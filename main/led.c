@@ -1,7 +1,7 @@
 #include "led.h"
 
 #define LED_GPIO 2
-#define BLINK_PERIOD_MS 500
+#define BLINK_PERIOD_MS 250
 
 void led_start(void) {
     gpio_set_direction(LED_GPIO, GPIO_MODE_OUTPUT);
